@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="output.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+<body>
+    <!-- small banner -->
+     <div class="bg-[#230f08] h-[35px] flex justify-center items-center">
+        <h1 class="text-center text-white">Redefine Your Sparkle</h1>
+     </div>
+     <!-- navbar -->
+     <nav class="flex justify-between items-center h-[70px] bg-white">
+        <ul class="flex justify-center items-center gap-8 font-semibold px-4">
+            <li>Rings</li>
+            <li>Braclate</li>
+            <li>Earings</li>
+            <li>Bangles</li>
+        </ul>
+
+        <!-- logo -->
+         <div>
+         <h1 class="text-4xl font-bold tracking-[0.4em] uppercase">SIMUÉRO</h1>
+         </div>
+
+         <!-- buttons -->
+<div class="flex justify-center items-center gap-4 px-4">
+  <button class="py-1 px-4 border border-black text-sm text-black font-semibold uppercase tracking-wide hover:bg-black hover:text-white transition-colors duration-300">
+    Sign In
+  </button>
+
+  <button class="py-1 px-4 border border-black text-sm text-black font-semibold uppercase tracking-wide hover:bg-black hover:text-white transition-colors duration-300">
+    Sign Up
+  </button>
+</div>
+
+
+     </nav>
+
+<!-- hero -->
+<div class="relative">
+
+  <!-- 3 Images Side by Side -->
+  <div class="flex">
+    <img class="w-[500px] h-[550px] object-cover" src="image/model8.jpg" alt="">
+    <img class="w-[500px] h-[550px] object-cover" src="image/model5.jpg" alt="">
+    <img class="w-[500px] h-[550px] object-cover" src="image/model4.jpg" alt="">
+  </div>
+
+  <!-- ONE CENTERED TEXT OVERLAY -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center text-white bg-black/20">
+  <h1 class="text-6xl font-bold tracking-[0.4em] uppercase">SIMUÉRO</h1>
+<div class="max-w-xl">
+  <p class="text-lg mt-2 w-[20px]">
+    Luxury handcrafted jewelry for the modern woman. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum enim maxime quam?
+  </p>
+
+  <p class="text-lg text-center">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum enim maxime quam?
+  </p>
+    <div class="flex gap-4 justify-center mt-8">
+  <button class="px-6 py-3 border border-white text-white font-semibold uppercase tracking-wide hover:bg-white hover:text-black transition-colors duration-300">
+    Show Now
+  </button>
+
+  <button class="px-6 py-3 border border-white text-white font-semibold uppercase tracking-wide hover:bg-white hover:text-black transition-colors duration-300">
+    Collections
+  </button>
+
+  <button class="px-6 py-3 border border-white text-white font-semibold uppercase tracking-wide hover:bg-white hover:text-black transition-colors duration-300">
+    Learn More
+  </button>
+</div>
+
+</div>
+
+  </div>
+
+</div>
+
+<!-- bestseller -->
+<div>
+<h1 class="text-4xl font-bold tracking-[0.4em] uppercase mt-8 font-semibold">Customer Favorites</h1>
+</div>
+<!-- cards -->
+<div id="scrollSlider" class="flex flex-nowrap overflow-x-auto scroll-hide items-center px-4 gap-5 ">
+ <div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[270px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell6.jpg" alt="Product Image">
+    </div>
+    <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+       <p class="font-bold">Price: 33</p>
+      <p class="font-bold">12Grm</p>
+    </div>
+
+  </div>
+ <div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[270px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell5.jpg" alt="Product Image">
+    </div>
+    <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+       <p class="font-bold">Price: 33</p>
+      <p class="font-bold">12Grm</p>
+    </div>
+
+  </div>
+  <div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[270px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell6.jpg" alt="Product Image">
+    </div>
+    <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+      <p class="font-bold">Price: 33</p>
+      <p class="font-bold">12Grm</p>
+    </div>
+
+  </div>
+<div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[270px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell6.jpg" alt="Product Image">
+    </div>
+  <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+        <p class="font-bold">Price: 33</p>
+      <p class="font-bold">12Grm</p>
+    </div>
+
+  </div>
+  <div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[290px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell1.jpg" alt="Product Image">
+    </div>
+    <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+     <p class="font-bold">Price: 33</p>
+      <p class="font-bold">12Grm</p>
+    </div>
+  </div>
+  <div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[270px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell2.jpg" alt="Product Image">
+    </div>
+   <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+ <p class="font-bold">Price: 33</p>
+      <p class="font-bold">12Grm</p>
+    </div>
+
+  </div>
+  <div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[270px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell3.jpg" alt="Product Image">
+    </div>
+   <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+ <p class="font-bold">Price: 33</p>
+      <p class="font-bold">12Grm</p>
+    </div>
+
+  </div>
+  <div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[270px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell4.jpeg" alt="Product Image">
+    </div>
+   <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+  <p class="font-bold">Price: 33</p>
+        <p class="font-bold">12Grm</p>
+    </div>
+
+  </div>
+  <div class="flex-none">
+    <!-- Image grows downward -->
+    <div class="h-[250px] w-[270px] mt-[80px] bg-[#Dad1c7] flex items-center justify-center 
+                transition-all duration-300 origin-bottom hover:scale-y-125">
+      <img class="h-full w-full object-cover" src="image/jell6.jpg" alt="Product Image">
+    </div>
+   <div class="flex justify-between items-center mt-2 px-1 transition-all duration-300 text-sm font-semibold">
+ <p class="font-bold">Price: 33</p>
+  <p class="font-bold">12Grm</p>
+    </div>
+
+  </div>
+</div>
+    <!-- banner 1 -->
+     <div class="flex justify-between items-center bg-[#230f08] h-[600px] mt-8">
+        <!-- textarea -->
+        <div class="w-[600px] ">
+          <div class="h-[500px] flex items-start pl-4">
+            <h1 class="text-6xl font-bold tracking-[0.4em] uppercase text-white mt-4">Emotion Embrace Techniques</h1>
+  <!-- <h1 class="text-start font-bold text-6xl text-white w-[300px] mt-8" style="font-family: 'Noto Serif', serif;">Emotion Embrace Techniques</h1> -->
+</div>
+
+           <p class="text-1xl font-bold tracking-[0.4em] uppercase text-white mt-4 pl-4 mb-2">s quia accusantium omnis, libero eveniet sit rerum amet, commodi, tempora quaerat temporibus error ad debitis!</p>
+        </div>
+        <!-- grid -->
+<div class="flex justify-center items-center gap-4">
+    <div class="flex flex-col gap-4">
+    <img class="h-[150px] w-[160px]" src="image/handjewellary.png" alt="" >
+    <img   class="h-[150px] w-[160px]"  src="image/handjewellary.png" alt="">
+    <img   class="h-[150px] w-[160px]"   src="image/handjewellary.png" alt="">
+    
+</div>
+    <img src="image/handjewellary.png" alt="" class="h-[600px] w-[700px]">
+</div>
+     </div>
+     <!-- slide -->
+<div class="flex items-start gap-[200px]" style="background-color: #e0ddd8; font-family: 'Noto Serif', serif;">
+  <!-- left side -->
+  <div>
+    <img id="leftImg" class="h-[600px] w-[700px]" src="image/neck.jpg" alt="">
+  </div>
+
+  <!-- right side -->
+  <div class="flex flex-col items-center mt-8">
+    <!-- Title and Subtitle -->
+    <h1 class="text-4xl font-bold tracking-[0.4em] uppercase">THE LOOK OF 2036</h1>
+    <p class="text-1xl font-bold tracking-[0.4em] uppercase mt-6">Lorem ipsum dolor sit amet.</p>
+
+    <!-- Image with Navigation Buttons -->
+    <div class="flex items-center gap-4">
+      <!-- Previous Button -->
+      <button id="prevBtn" class="bg-black text-white px-4 py-2 rounded hover:bg-gray-800" style="font-family: 'Noto Serif', serif;">
+        &#10094;
+      </button>
+
+      <!-- Image Box -->
+      <div class="border rounded border-gray-400 p-2 h-[260px] w-[370px] flex items-center justify-center mt-6" style="background-color: #cac7c2;">
+        <img id="rightImg" class="h-[300px] w-[370px] object-contain" src="image/rg1.png" alt="Right Image">
+      </div>
+
+      <!-- Next Button -->
+      <button id="nextBtn" class="bg-black text-white px-4 py-2 rounded hover:bg-gray-800" style="font-family: 'Noto Serif', serif;">
+        &#10095;
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="flex justify-between items-center mt-4 w-[380px]">
+      <p id="weight" class="text-lg font-medium" style="font-family: 'Noto Serif', serif;">12grm</p>
+      <p id="price" class="text-lg font-medium" style="font-family: 'Noto Serif', serif;">$44.66</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- footer -->
+<div class="flex justify-between items-center px-8 bg-[#230f08] ">
+     
+<!-- right side -->
+<div class="flex flex-col ">
+     <div>
+ <h1 class="text-6xl font-bold tracking-[0.4em] uppercase text-white">SIMUÉRO</h1>
+ </div>
+<div class="w-[400px] mt-8 text-[#4a341f]">
+    
+   
+
+    <h2 class=" font-semibold text-xl text-white">Our Promise</h2>
+    <p class="mt-1 text-white">
+        Every piece is made using certified materials and undergoes strict quality checks. 
+        We promise authenticity, 
+    </p>
+
+    
+</div>
+
+</div>
+<!-- left side -->
+ <div class="flex justify-center gap-[50px] items-start px-8 py-10  text-[#4a341f]">
+    
+    <ul>
+        <h2 class="font-semibold text-lg mb-2 text-white">Shop</h2>
+        <li  class="text-white">Rings</li>
+        <li class="text-white">Earrings</li>
+        <li class="text-white">Necklaces</li>
+        <li class="text-white">Bracelets</li>
+        <li class="text-white">Mangalsutra</li>
+       
+    </ul>
+
+    <ul class="text-white">
+        <h2 class="font-semibold text-lg mb-2">Customer Service</h2>
+        <li>Track Order</li>
+        <li>Return & Exchange</li>
+        
+    </ul>
+
+    <ul class="text-white">
+        <h2 class="font-semibold text-lg mb-2">Company</h2>
+        <li>About Us</li>
+        <li>Our Story</li>
+        <li>Craftsmanship</li>
+        <li>Sustainability</li>
+        
+    </ul>
+
+    <ul class="text-white">
+        <h2 class="font-semibold text-lg mb-2">Legal</h2>
+        <li>Privacy Policy</li>
+        <li>Terms & Conditions</li>
+        <li>Refund Policy</li>
+        <li>Cookie Policy</li>
+        <li>Jewellery Certification</li>
+        <li>Disclaimer</li>
+        <li>Secure Payments</li>
+    </ul>
+
+    <ul class="text-white">
+        <h2 class="font-semibold text-lg mb-2">Follow Us</h2>
+        <li>Instagram</li>
+        <li>Facebook</li>
+        <li>Pinterest</li>
+        <li>YouTube</li>
+        <li>Twitter</li>
+        <li>LinkedIn</li>
+        <li>WhatsApp</li>
+    </ul>
+
+</div>
+
+ </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
